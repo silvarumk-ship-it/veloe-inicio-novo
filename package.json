@@ -1,0 +1,33 @@
+{
+  "name": "veloe-central-atendimento",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Central de atendimento e serviços TAG Tecnologia para o Sistema Financeiro S.A. – Soluções rápidas, seguras e transparentes",
+  "author": "TAG TECNOLOGIA PARA O SISTEMA FINANCEIRO S.A.",
+  "license": "MIT",
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "lint": "next lint"
+  },
+  "dependencies": {
+    "next": "^14.2.0",
+    "react": "^18.3.0",
+    "react-dom": "^18.3.0"
+  },
+  "devDependencies": {
+    "@types/node": "^20.14.0",
+    "@types/react": "^18.3.0",
+    "@types/react-dom": "^18.3.0",
+    "autoprefixer": "^10.4.20",
+    "eslint": "^8.57.0",
+    "eslint-config-next": "^14.2.0",
+    "postcss": "^8.4.40",
+    "tailwindcss": "^3.4.0",
+    "typescript": "^5.5.0"
+  },
+  "engines": {
+    "node": ">=18.17.0"
+  }
+}
